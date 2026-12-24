@@ -122,7 +122,7 @@ export default function TermsContent() {
                 1. The Promoter
               </h2>
               <p>
-                1.1. The Promoter is: <strong className="text-text-primary">Charity Draws Ltd</strong> ("Charity Draws"), a company registered in England & Wales (Company Number: Pending Registration), whose registered office is at Synergy House, Lawson Street, North Shields NE29 6TG.
+                1.1. The Promoter is: <strong className="text-text-primary">Tactical Competitions LTD (Company Registration No. 17309651), trading as Charity Draws</strong>, whose registered office is at Synergy House, Lawson Street, North Shields NE29 6TG.
               </p>
               <p>
                 1.2. Our correspondence address is: <span className="text-text-primary font-medium">Synergy House, Lawson Street, North Shields NE29 6TG</span>.
@@ -188,7 +188,7 @@ export default function TermsContent() {
                   You may enter any competition for free by post by complying with the following conditions:
                 </p>
                 <ul className="list-disc list-inside space-y-1.5 text-xs text-text-secondary pl-2">
-                  <li>Send your entry on an unenclosed postcard by 1st or 2nd class post to: <strong className="text-text-primary">Charity Draws Ltd, Synergy House, Lawson Street, North Shields NE29 6TG</strong>.</li>
+                  <li>Send your entry on an unenclosed postcard by 1st or 2nd class post to: <strong className="text-text-primary">Tactical Competitions LTD (trading as Charity Draws), Synergy House, Lawson Street, North Shields NE29 6TG</strong>.</li>
                   <li>Include your full name, postal address, contact phone number, email address, and the exact Competition Name.</li>
                   <li><strong>Mandatory Requirement:</strong> You MUST have created a free registered account on the Website for the free entry to be processed. Details on the postcard MUST correspond exactly to your registered account.</li>
                   <li>Each free entry must be posted separately in an individual postcard. Bulk entries in an envelope will count as only one single entry.</li>
